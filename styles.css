@@ -73,3 +73,42 @@ h1 span {
     transform: translateY(-5px); /* Gentle lifting effect on hover */
     box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3); /* Soft glow effect */
 }
+
+/* 5. PROJECTS SECTION
+   Standardizing the display of portfolio items for high readability.
+*/
+#projects {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+#projects h2 {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.project-card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    max-width: 500px;
+    margin: 0 auto; /* Centers the card */
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    border-color: var(--accent-color);
+}
+
+.project-card h3 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    margin-bottom: 25px;
+    color: #cbd5e1; /* Slightly lighter gray for the description */
+}
