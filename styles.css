@@ -28,6 +28,49 @@ body {
     overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
 }
 
+/* --- Navigation Styling --- */
+header {
+    background-color: rgba(15, 23, 42, 0.9); /* Azul escuro semi-transparente */
+    backdrop-filter: blur(10px); /* Efeito de vidro fosco chique */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1rem 10%;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem; /* Espaço entre os links */
+    list-style: none; /* Remove as bolinhas da lista */
+}
+
+nav ul li a {
+    text-decoration: none; /* REMOVE O SUBLINHADO */
+    color: #94a3b8; /* Cor cinza elegante */
+    font-weight: 500;
+    transition: color 0.3s ease; /* Transição suave na cor */
+    font-size: 0.95rem;
+}
+
+/* Efeito ao passar o mouse */
+nav ul li a:hover {
+    color: var(--accent-color); /* Muda para a cor de destaque (azul claro) */
+}
+
+/* Estilo para o link do GitHub se quiser dar um destaque extra */
+nav ul li a[href*="github"] {
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+}
+
 /* 3. HERO SECTION (Main Landing Area)
    Utilizing Flexbox for perfect element alignment. This section 
    functions as the user's first impression of the professional profile.
